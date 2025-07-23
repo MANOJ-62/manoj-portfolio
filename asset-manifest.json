@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "https://manoj-62.github.io/Portfolio/static/css/main.bf538fe7.css",
+    "main.js": "https://manoj-62.github.io/Portfolio/static/js/main.4ee280cf.js",
+    "static/media/HeroImage.jpg": "https://manoj-62.github.io/Portfolio/static/media/HeroImage.4bb4d99af3f2164005e0.jpg",
+    "index.html": "https://manoj-62.github.io/Portfolio/index.html",
+    "main.bf538fe7.css.map": "https://manoj-62.github.io/Portfolio/static/css/main.bf538fe7.css.map",
+    "main.4ee280cf.js.map": "https://manoj-62.github.io/Portfolio/static/js/main.4ee280cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf538fe7.css",
+    "static/js/main.4ee280cf.js"
+  ]
+}
