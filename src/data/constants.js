@@ -387,38 +387,38 @@ export const education = [
 ];
 
 export const projects = [
-  // {
-  //   id: 0,
-  //   title: "My Portfolio",
-  //   date: "July 2025 - July 2025",
-  //   description:
-  //     "This is my portfolio shows all my Bio in Discription.",
-  //   image:
-  //     "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Portfolio.png?raw=true",
-  //   tags: ["AngularJs", "JavaScript", "HTML", "CSS", "styled-completed"],
-  //   category: "Frontend app",
-  //   github: "https://github.com/MANOJ-62/Portfolio",
-  //   webapp: "https://manoj-62.github.io/Portfolio/",
-  // },
-  // {
-  //   id: 1,
-  //   title: "Portfolio",
-  //   date: "Sep 2023 - Nov 2023",
-  //   description:
-  //     "This is my portfolio shows all my Bio in Description",
-  //   image:
-  //     "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Portfolio-old.png?raw=true",
-  //   tags: [
-  //     "ReactJs",
-  //     "JavaScript",
-  //     "HTML",
-  //     "CSS",
-  //     "Redux",
-  //   ],
-  //   category: "Frontend app",
-  //   github: "https://github.com/MANOJ-62/Portfolio",
-  //   webapp: "https://manojdev-pf.netlify.app/",
-  // },
+  {
+    id: 0,
+    title: "My Portfolio",
+    date: "July 2025 - July 2025",
+    description:
+      "This is my portfolio shows all my Bio in Discription.",
+    image:
+      "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Portfolio.png?raw=true",
+    tags: ["AngularJs", "JavaScript", "HTML", "CSS", "styled-completed"],
+    category: "Frontend app",
+    github: "https://github.com/MANOJ-62/Portfolio",
+    webapp: "https://manoj-62.github.io/Portfolio/",
+  },
+  {
+    id: 1,
+    title: "Portfolio",
+    date: "Sep 2023 - Nov 2023",
+    description:
+      "This is my portfolio shows all my Bio in Description",
+    image:
+      "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Portfolio-old.png?raw=true",
+    tags: [
+      "ReactJs",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Redux",
+    ],
+    category: "Frontend app",
+    github: "https://github.com/MANOJ-62/Portfolio",
+    webapp: "https://manojdev-pf.netlify.app/",
+  },
   // {
   //   id: 2,
   //   title: "hackerRankAutomation",
@@ -482,54 +482,54 @@ export const projects = [
 ];
 
 export const certificates = [
-  // {
-  //   id: 0,
-  //   title: "Infosys Certified Java Programmer",
-  //   date: "Nov 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_Java_Programmer.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
-  // {
-  //   id: 1,
-  //   title: "Infosys Certified Spring Microservices Developer",
-  //   date: "Nov 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_Spring_Microservices_Developer.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
-  // {
-  //   id: 2,
-  //   title: "Infosys Certified L1 Junior Web Programmer",
-  //   date: "Nov 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Web_Programmer.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
-  // {
-  //   id: 3,
-  //   title: "Infosys Certified L1 Junior Linux Admin Professional",
-  //   date: "Oct 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Linux_Admin_Professional.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
-  // {
-  //   id: 4,
-  //   title: "Infosys Certified L1 Junior Open Source Programmer",
-  //   date: "Oct 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Open_Source_Programmer.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
-  // {
-  //   id: 5,
-  //   title: "Spring Boot Certification",
-  //   date: "Oct 2024",
-  //   image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/SpringBoot.png?raw=true",
-  //   organization: "Infosys Limited",
-  //   url: "verification_url_if_any"
-  // },
+  {
+    id: 0,
+    title: "Infosys Certified Java Programmer",
+    date: "Nov 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_Java_Programmer.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
+  {
+    id: 1,
+    title: "Infosys Certified Spring Microservices Developer",
+    date: "Nov 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_Spring_Microservices_Developer.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
+  {
+    id: 2,
+    title: "Infosys Certified L1 Junior Web Programmer",
+    date: "Nov 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Web_Programmer.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
+  {
+    id: 3,
+    title: "Infosys Certified L1 Junior Linux Admin Professional",
+    date: "Oct 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Linux_Admin_Professional.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
+  {
+    id: 4,
+    title: "Infosys Certified L1 Junior Open Source Programmer",
+    date: "Oct 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/Infosys_Certified_L1_Junior_Open_Source_Programmer.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
+  {
+    id: 5,
+    title: "Spring Boot Certification",
+    date: "Oct 2024",
+    image: "https://github.com/MANOJ-62/Portfolio/blob/main/assets/cerificates/SpringBoot.png?raw=true",
+    organization: "Infosys Limited",
+    url: "verification_url_if_any"
+  },
   // Add more certificates as needed
 ];
 
