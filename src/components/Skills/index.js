@@ -124,7 +124,7 @@ const Skills = () => {
     <Container id="skills">
       <Wrapper>
         <Title>Skills</Title>
-        <Desc>I have about 3.5+ years professional experience in below technologies.
+        <Desc>I have about 4+ years professional experience in below technologies.
         </Desc>
         <SkillsContainer>
           {skills.map((skill) => (
