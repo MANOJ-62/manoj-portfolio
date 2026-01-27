@@ -159,6 +159,15 @@ const Skill = styled.div`
     }
 `
 
+const Project = styled.div`
+    font-size: 14px;
+    font-weight: 600;
+    color: ${({ theme }) => theme.text_primary + 99};
+    @media only screen and (max-width: 768px){
+        font-size: 12px;
+    }
+`
+
 
 
 const ExperienceCard = ({ experience }) => {
@@ -170,6 +179,7 @@ const ExperienceCard = ({ experience }) => {
                     <Role>{experience.role}</Role>
                     <Company>{experience.company}</Company>
                     <Date>{experience.date}</Date>
+                    {/*<Project>Project:  {experience.project}</Project>*/}
                 </Body>
             </Top>
             <Description>
@@ -180,6 +190,8 @@ const ExperienceCard = ({ experience }) => {
                 {experience?.desc && (
                     Array.isArray(experience.desc) ? (
                         <DescriptionList>
+                            <Project>Project :  {experience.project}</Project>
+                            <br />
                             {experience.desc.map((point, index) => (
                                 <DescriptionItem key={index}>{point}</DescriptionItem>
                             ))}
