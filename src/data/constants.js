@@ -28,7 +28,7 @@ inter-system communication.
     // "https://drive.google.com/file/d/1W-0TwZlOrgggCvf74gBZwDhgPeW25f1u/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/manoj-r-47a683226",
   twitter: "https://twitter.com/Manoj626626",
-  insta: "https://www.instagram.com/_._m__a__n__o__j_._",
+  insta: "https://www.instagram.com/mrmanoj.in",
   facebook: "https://www.facebook.com/profile.php?id=100091158594921",
 };
 
