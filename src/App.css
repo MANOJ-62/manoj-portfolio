@@ -39,3 +39,20 @@ body{
   ::-webkit-scrollbar-thumb:hover {
     background: #626970;
   }
+
+section, div[id] {
+    clip-path: none !important;
+    transform: none !important;
+    border-radius: 0 !important;
+}
+
+#skills {
+    clip-path: none !important;
+    transform: none !important;
+    background: #1C1C27 !important;
+}
+
+#projects {
+    clip-path: none !important;
+    transform: none !important;
+}

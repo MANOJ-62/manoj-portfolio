@@ -2,6 +2,15 @@ import React from 'react'
 import styled from 'styled-components'
 import { skills } from '../../data/constants'
 
+// const Container = styled.div`
+// display: flex;
+// flex-direction: column;
+// justify-content: center;
+// position: relative;
+// z-index: 1;
+// align-items: center;
+// `
+
 const Container = styled.div`
 display: flex;
 flex-direction: column;
@@ -9,7 +18,13 @@ justify-content: center;
 position: relative;
 z-index: 1;
 align-items: center;
+background: #1C1C27;   /* SAME as Projects section */
+width: 100%;
+padding-bottom: 40px;
+//border-top: 2px solid #854CE6;
+
 `
+
 
 const Wrapper = styled.div`
 position: relative;

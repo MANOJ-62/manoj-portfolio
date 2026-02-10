@@ -85,6 +85,7 @@ const Copyright = styled.p`
 `;
 
 function Footer() {
+  const year = new Date().getFullYear();
   return (
     <FooterContainer>
       <FooterWrapper>
@@ -103,7 +104,7 @@ function Footer() {
           <SocialMediaIcon href={Bio.insta} target="display"><InstagramIcon /></SocialMediaIcon>
         </SocialMediaIcons>
         <Copyright>
-          &copy; 2025 Manoj R. All rights reserved.
+          &copy;  {year} Manoj R. All rights reserved.
         </Copyright>
 
       </FooterWrapper>
