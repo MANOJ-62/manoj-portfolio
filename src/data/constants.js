@@ -280,6 +280,39 @@ export const skills = [
 
 export const experiences = [
   {
+    id: 0,
+    img: "https://www.legaleraonline.com/h-upload/2025/09/01/1651875-cognizant.jpg",
+    role: "Senior Java Developer",
+    company: "Cognizant",
+    date: "Feb 2026 - Present",
+    project: "Banking",
+    // project: " Finacle (Core Banking Platform)",
+
+    desc: [
+      // "Built RESTful APIs with Java & Spring Boot, implementing JWT/OAuth2 authentication for secure data exchange.",
+      // "Led the creation of an automation portal for service ticket management in web applications and databases.",
+      // "Managed Docker containerization for applications.",
+      // "Developed and implemented a customized Logging Engine to efficiently manage and categorize logs.",
+      // "Integrated Cloud Vault into the application to manage secrets securely.",
+      // "Designed and implemented microservices using Spring Boot to manage intricate business workflows",
+      // "Implemented asynchronous processing with Apache Kafka."
+    ],
+    skills: [
+      "Java",
+      "Spring Boot",
+      "Docker",
+      "Jenkins",
+      "Kubernetes",
+      "Microservices",
+      "Kafka",
+      "Redis",
+      "OAuth2",
+      "JWT",
+      "RestAPI"
+    ],
+    doc: "",
+  },
+  {
     id: 1,
     img: "data:image/jpeg;base64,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",
     role: "Full-Stack Developer",
@@ -355,39 +388,6 @@ export const experiences = [
       "Git",
       "GitHub",
       "Log4j",
-      "OAuth2",
-      "JWT",
-      "RestAPI"
-    ],
-    doc: "",
-  },
-  {
-    id: 0,
-    img: "https://www.legaleraonline.com/h-upload/2025/09/01/1651875-cognizant.jpg",
-    role: "Senior Java Developer",
-    company: "Cognizant",
-    date: "Feb 2026 - Present",
-    project: "Banking",
-    // project: " Finacle (Core Banking Platform)",
-
-    desc: [
-      // "Built RESTful APIs with Java & Spring Boot, implementing JWT/OAuth2 authentication for secure data exchange.",
-      // "Led the creation of an automation portal for service ticket management in web applications and databases.",
-      // "Managed Docker containerization for applications.",
-      // "Developed and implemented a customized Logging Engine to efficiently manage and categorize logs.",
-      // "Integrated Cloud Vault into the application to manage secrets securely.",
-      // "Designed and implemented microservices using Spring Boot to manage intricate business workflows",
-      // "Implemented asynchronous processing with Apache Kafka."
-    ],
-    skills: [
-      "Java",
-      "Spring Boot",
-      "Docker",
-      "Jenkins",
-      "Kubernetes",
-      "Microservices",
-      "Kafka",
-      "Redis",
       "OAuth2",
       "JWT",
       "RestAPI"
