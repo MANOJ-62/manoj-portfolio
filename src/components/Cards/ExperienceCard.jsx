@@ -199,6 +199,7 @@ const ExperienceCard = ({ experience }) => {
                                 >
                                     {experience.project}
                                 </a>
+                                {experience.projectDesc}
                             </Project>
                             <br />
                             {experience.desc.map((point, index) => (

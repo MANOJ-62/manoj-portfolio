@@ -286,7 +286,9 @@ export const experiences = [
     company: "Cognizant",
     date: "Feb 2026 - Present",
     project: "Banking",
-    projectLink: "",
+    projectDesc: "(Bank of America)",
+    projectLink: "#",
+    
     // project: " Finacle (Core Banking Platform)",
 
     desc: [
@@ -319,7 +321,8 @@ export const experiences = [
     role: "Full-Stack Developer",
     company: "SRM Technologies",
     date: "Mar 2025 - Feb 2026",
-    project: "Corbion  (Sustainable Ingredients & Food Preservation Platform)",
+    project: "Corbion",
+    projectDesc: " (Sustainable Ingredients & Food Preservation Platform)",
     projectLink: "https://www.corbion.com/",
     // desc: "Designed and developed full-stack applications using Java, Spring Boot, and Angular; integrated Salesforce, built scalable microservices, and optimized SQL queries for high-performance data handling",
     desc: [
@@ -348,7 +351,8 @@ export const experiences = [
     role: "Java Developer",
     company: "Infosys Limited",
     date: "Dec 2021 - Feb-2025",
-    project: " Finacle (Core Banking Platform)",
+    project: " Finacle",
+    projectDesc: " (Core Banking Platform)",
     projectLink: "https://www.finacle.com/",
     // desc: "Developed scalable microservices and RESTful APIs using Java, Spring Boot, and Apache Camel/Kafka; led automation and containerization with Docker, integrated secure secret management with Cloud Vault, and enhanced system performance, reliability, and maintainability across distributed applications.",
     // desc: [
