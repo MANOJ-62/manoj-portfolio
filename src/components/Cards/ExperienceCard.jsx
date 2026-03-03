@@ -190,7 +190,16 @@ const ExperienceCard = ({ experience }) => {
                 {experience?.desc && (
                     Array.isArray(experience.desc) ? (
                         <DescriptionList>
-                            <Project>Project :  {experience.project}</Project>
+                            <Project>
+                                Project : {""}
+                                <a
+                                href={experience.projectLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >
+                                    {experience.project}
+                                </a>
+                            </Project>
                             <br />
                             {experience.desc.map((point, index) => (
                                 <DescriptionItem key={index}>{point}</DescriptionItem>
