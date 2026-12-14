@@ -60,3 +60,19 @@ The all-enabled fixture build and browser tests were exercised; the final defaul
 ## E-commerce preview — owner approval
 
 The owner supplied and explicitly approved public display of the branded e-commerce screenshot and development URL `https://ecom-demo-fe.vercel.app/`. The project remains launch pending; the link is a development preview, not a production launch. The image is in `public/projects/ecommerce/development-preview.png`; project content and link label are in `src/content/projects.ts`. No technology stack, client metrics or unverified functionality was added.
+
+## Targeted visual refinements — 2026-12-14
+
+Mobile hero spacing and portrait framing were refined without changing the desktop layout. Experience contributions retain their original wording, with clearer hierarchy, accent markers and project technology tags. Optional employer logos render beneath location with a broken-image fallback; approved assets for Cognizant, SRM Technologies and Infosys remain missing (see LOGO-01 in PLACEHOLDERS.md). Feature flags and hosting configuration remain unchanged.
+
+Validation: formatting, lint, TypeScript, content validation, six unit tests and production build passed; the default browser suite passed 12 tests with four fixture-only tests skipped. Captured 56 full-page screenshots in `visual-refinements/screenshots/` across 320, 375, 390, 414, 768, 1024 and 1440 px in light, dark and system light/dark settings. Automated checks found no document-level horizontal overflow or theme mismatches; some below-the-fold lazy images were still unloaded during the sweep, so those checks do not establish image failures. The build required local worker permissions after a sandbox subprocess error.
+
+## Employer logos — 2026-12-14
+
+The owner supplied logo images for Cognizant, SRM Technologies and Infosys. They are configured in `src/content/profile.ts` and stored under `public/logos/`; the existing broken-image fallback remains. The supplied Cognizant image is cropped at its right edge, so a complete replacement would improve it.
+
+## Experience visual polish — 2026-12-14
+
+Experience logos use transparent original assets: Cognizant's official media package (light and reversed), SRM Tech's official site (light and white), and the unmodified Infosys wordmark sourced from Wikimedia Commons' Infosys PDF extraction. The prior white-background images are no longer configured. List markers explicitly override the global reset. Logo variants follow the existing theme attribute; no brand recoloring is applied.
+
+Validation: formatting, lint, type checking, six unit tests and the production build passed. The existing production browser suite passed 12 tests, with four fixture-only tests skipped. Rendered experience captures at 375, 768 and 1440 px in light and dark themes are in `visual-refinements/experience-final/`; checks confirmed loaded theme-appropriate logos, disc markers and no document-level horizontal overflow. Official Cognizant assets: https://www.cognizant.com/us/en/about-cognizant/media-files; SRM Tech assets: https://www.srmtech.com/; Infosys source: https://commons.wikimedia.org/wiki/File:Infosys_logo.svg.

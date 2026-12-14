@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { CompanyLogo } from "@/components/company-logo";
 const { experience } = localContent.getProfile();
 import Link from "next/link";
 import { localContent } from "@/lib/content/provider";
@@ -33,9 +33,9 @@ export default function Experience() {
               <span className="mono">
                 0{i + 1} / {e.period}
               </span>
-              {e.logo && <Image src={e.logo} alt="" width={48} height={48} />}
               <h2>{e.company}</h2>
               <p>{e.location}</p>
+              {e.logo && <CompanyLogo src={e.logo} darkSrc={e.logoDark} />}
             </div>
             <div>
               <h3>{e.role}</h3>
@@ -55,7 +55,7 @@ export default function Experience() {
                     </Link>
                   ))}
               </div>
-              <p className="experience-tech">
+              <div className="tags experience-tech">
                 {[
                   ...new Set(
                     localContent
@@ -63,8 +63,10 @@ export default function Experience() {
                       .filter((p) => p.organization === e.company)
                       .flatMap((p) => p.technologies),
                   ),
-                ].join(" · ")}
-              </p>
+                ].map((technology) => (
+                  <span key={technology}>{technology}</span>
+                ))}
+              </div>
             </div>
           </section>
         ))}

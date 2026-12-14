@@ -1,0 +1,226 @@
+{
+  "count": 56,
+  "issues": [
+    {
+      "width": 320,
+      "mode": "light",
+      "route": "home",
+      "scroll": 320,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "dark",
+      "route": "home",
+      "scroll": 320,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "system-light",
+      "route": "home",
+      "scroll": 320,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 320,
+      "mode": "system-dark",
+      "route": "home",
+      "scroll": 320,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 375,
+      "mode": "light",
+      "route": "home",
+      "scroll": 375,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 375,
+      "mode": "dark",
+      "route": "home",
+      "scroll": 375,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 375,
+      "mode": "system-light",
+      "route": "home",
+      "scroll": 375,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 375,
+      "mode": "system-dark",
+      "route": "home",
+      "scroll": 375,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "light",
+      "route": "home",
+      "scroll": 390,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "route": "home",
+      "scroll": 390,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "system-light",
+      "route": "home",
+      "scroll": 390,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "system-dark",
+      "route": "home",
+      "scroll": 390,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 414,
+      "mode": "light",
+      "route": "home",
+      "scroll": 414,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 414,
+      "mode": "dark",
+      "route": "home",
+      "scroll": 414,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 414,
+      "mode": "system-light",
+      "route": "home",
+      "scroll": 414,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 414,
+      "mode": "system-dark",
+      "route": "home",
+      "scroll": 414,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "light",
+      "route": "home",
+      "scroll": 768,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "dark",
+      "route": "home",
+      "scroll": 768,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "system-light",
+      "route": "home",
+      "scroll": 768,
+      "theme": "light",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "system-dark",
+      "route": "home",
+      "scroll": 768,
+      "theme": "dark",
+      "imagesNotLoadedAtCheck": [
+        "http://127.0.0.1:4174/devStart/homepage.png",
+        "http://127.0.0.1:4174/projects/ecommerce/development-preview.png"
+      ]
+    }
+  ],
+  "notes": "These below-the-fold lazy images were not complete at check time; this result does not establish broken image URLs. No overflow or theme mismatch was detected."
+}

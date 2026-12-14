@@ -1331,3 +1331,84 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Focused experience and mobile hero refinements */
+.experience-entry h3 {
+  font-weight: 600;
+}
+.experience-entry p.accent {
+  margin: 8px 0 0;
+  line-height: 1.6;
+}
+.experience-entry ul {
+  margin: 16px 0 0;
+  list-style: disc outside;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+.experience-entry li + li {
+  margin-top: 9px;
+}
+.experience-entry li {
+  margin-bottom: 0;
+  padding-left: 2px;
+}
+.experience-entry li::marker {
+  color: var(--accent);
+}
+.company-logo-slot {
+  margin-top: 16px;
+}
+.company-logo {
+  display: block;
+  width: 120px;
+  height: 40px;
+  object-fit: contain;
+  object-position: left center;
+}
+.company-logo--light,
+:root[data-theme="light"] .company-logo--dark {
+  display: none;
+}
+:root[data-theme="light"] .company-logo--light {
+  display: block;
+}
+.experience-tech {
+  margin-top: 20px;
+}
+@media (max-width: 900px) {
+  .hero {
+    row-gap: 28px;
+    padding-bottom: 40px;
+  }
+  .hero-aside {
+    margin-top: 0;
+  }
+  .hero-bottom {
+    position: static;
+    grid-column: 1;
+  }
+}
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 55px;
+  }
+  .hero-actions {
+    gap: 12px 18px;
+    margin-top: 24px;
+  }
+  .hero-actions .button {
+    min-height: 46px;
+  }
+  .portrait-frame {
+    aspect-ratio: 1;
+  }
+  .portrait-frame img {
+    object-position: center top;
+  }
+  .aside-caption {
+    margin-top: 12px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+}

@@ -6,10 +6,13 @@ export type Experience = {
   focus: string;
   bullets: string[];
   logo?: string;
+  logoDark?: string;
 };
 export const experience: Experience[] = [
   {
     company: "Cognizant",
+    logo: "/logos/cognizant-light.png",
+    logoDark: "/logos/cognizant-dark.png",
     role: "Senior Software Engineer",
     period: "February 2026 – Present",
     location: "Chennai, India",
@@ -23,6 +26,8 @@ export const experience: Experience[] = [
   },
   {
     company: "SRM Technologies",
+    logo: "/logos/srm-light.png",
+    logoDark: "/logos/srm-dark.png",
     role: "Java Developer",
     period: "March 2025 – February 2026",
     location: "Chennai, India",
@@ -35,6 +40,7 @@ export const experience: Experience[] = [
   },
   {
     company: "Infosys",
+    logo: "/logos/infosys.svg",
     role: "Java Developer",
     period: "December 2021 – February 2025",
     location: "Chennai, India",
