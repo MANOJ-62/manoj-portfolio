@@ -169,14 +169,6 @@ export default function Home() {
               alt="Manoj R, Senior Software Engineer"
               fetchPriority="high"
             />
-            <div className="portrait-label">
-              <span>ENGINEERING / CHENNAI</span>
-              <strong>
-                Designing systems
-                <br />
-                that connect.
-              </strong>
-            </div>
           </div>
           <div className="aside-caption">
             <span>JAVA · DISTRIBUTED SYSTEMS</span>
