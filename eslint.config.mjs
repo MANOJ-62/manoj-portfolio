@@ -1,0 +1,8 @@
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTypescript from "eslint-config-next/typescript";
+const config = [
+  ...nextVitals,
+  ...nextTypescript,
+  { ignores: ["out/**", ".next/**", "next-env.d.ts", "audit/**"] },
+];
+export default config;

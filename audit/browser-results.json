@@ -1,0 +1,1198 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "work",
+    "path": "/work/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Work | Manoj R",
+    "canonical": "https://mrmanoj.in/work/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "work",
+    "path": "/work/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Work | Manoj R",
+    "canonical": "https://mrmanoj.in/work/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "work",
+    "path": "/work/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Work | Manoj R",
+    "canonical": "https://mrmanoj.in/work/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "work",
+    "path": "/work/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Work | Manoj R",
+    "canonical": "https://mrmanoj.in/work/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "experience",
+    "path": "/experience/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Experience | Manoj R",
+    "canonical": "https://mrmanoj.in/experience/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "experience",
+    "path": "/experience/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Experience | Manoj R",
+    "canonical": "https://mrmanoj.in/experience/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "experience",
+    "path": "/experience/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Experience | Manoj R",
+    "canonical": "https://mrmanoj.in/experience/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "experience",
+    "path": "/experience/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Experience | Manoj R",
+    "canonical": "https://mrmanoj.in/experience/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "about",
+    "path": "/about/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "About | Manoj R",
+    "canonical": "https://mrmanoj.in/about/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "about",
+    "path": "/about/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "About | Manoj R",
+    "canonical": "https://mrmanoj.in/about/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "about",
+    "path": "/about/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "About | Manoj R",
+    "canonical": "https://mrmanoj.in/about/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "about",
+    "path": "/about/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "About | Manoj R",
+    "canonical": "https://mrmanoj.in/about/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "contact",
+    "path": "/contact/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Contact | Manoj R",
+    "canonical": "https://mrmanoj.in/contact/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "contact",
+    "path": "/contact/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Contact | Manoj R",
+    "canonical": "https://mrmanoj.in/contact/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "contact",
+    "path": "/contact/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Contact | Manoj R",
+    "canonical": "https://mrmanoj.in/contact/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "contact",
+    "path": "/contact/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Contact | Manoj R",
+    "canonical": "https://mrmanoj.in/contact/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "path": "/work/event-driven-merchant-servicing/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Event-driven merchant servicing | Manoj R",
+    "canonical": "https://mrmanoj.in/work/event-driven-merchant-servicing/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "path": "/work/event-driven-merchant-servicing/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Event-driven merchant servicing | Manoj R",
+    "canonical": "https://mrmanoj.in/work/event-driven-merchant-servicing/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "path": "/work/event-driven-merchant-servicing/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Event-driven merchant servicing | Manoj R",
+    "canonical": "https://mrmanoj.in/work/event-driven-merchant-servicing/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "path": "/work/event-driven-merchant-servicing/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Event-driven merchant servicing | Manoj R",
+    "canonical": "https://mrmanoj.in/work/event-driven-merchant-servicing/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "core-banking-reporting",
+    "path": "/work/core-banking-reporting/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Core banking financial reporting | Manoj R",
+    "canonical": "https://mrmanoj.in/work/core-banking-reporting/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "core-banking-reporting",
+    "path": "/work/core-banking-reporting/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Core banking financial reporting | Manoj R",
+    "canonical": "https://mrmanoj.in/work/core-banking-reporting/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "core-banking-reporting",
+    "path": "/work/core-banking-reporting/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Core banking financial reporting | Manoj R",
+    "canonical": "https://mrmanoj.in/work/core-banking-reporting/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "core-banking-reporting",
+    "path": "/work/core-banking-reporting/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Core banking financial reporting | Manoj R",
+    "canonical": "https://mrmanoj.in/work/core-banking-reporting/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "unifiedops-automation",
+    "path": "/work/unifiedops-automation/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "UnifiedOps automation platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/unifiedops-automation/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "unifiedops-automation",
+    "path": "/work/unifiedops-automation/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "UnifiedOps automation platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/unifiedops-automation/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "unifiedops-automation",
+    "path": "/work/unifiedops-automation/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "UnifiedOps automation platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/unifiedops-automation/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "unifiedops-automation",
+    "path": "/work/unifiedops-automation/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "UnifiedOps automation platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/unifiedops-automation/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "enterprise-integrations",
+    "path": "/work/enterprise-integrations/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Enterprise application integrations | Manoj R",
+    "canonical": "https://mrmanoj.in/work/enterprise-integrations/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "enterprise-integrations",
+    "path": "/work/enterprise-integrations/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Enterprise application integrations | Manoj R",
+    "canonical": "https://mrmanoj.in/work/enterprise-integrations/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "enterprise-integrations",
+    "path": "/work/enterprise-integrations/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Enterprise application integrations | Manoj R",
+    "canonical": "https://mrmanoj.in/work/enterprise-integrations/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "enterprise-integrations",
+    "path": "/work/enterprise-integrations/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Enterprise application integrations | Manoj R",
+    "canonical": "https://mrmanoj.in/work/enterprise-integrations/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "devstart",
+    "path": "/work/devstart/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "DevStart | Manoj R",
+    "canonical": "https://mrmanoj.in/work/devstart/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "devstart",
+    "path": "/work/devstart/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "DevStart | Manoj R",
+    "canonical": "https://mrmanoj.in/work/devstart/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "devstart",
+    "path": "/work/devstart/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "DevStart | Manoj R",
+    "canonical": "https://mrmanoj.in/work/devstart/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "devstart",
+    "path": "/work/devstart/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "DevStart | Manoj R",
+    "canonical": "https://mrmanoj.in/work/devstart/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "path": "/work/custom-ecommerce-platform/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Custom e-commerce platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/custom-ecommerce-platform/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "path": "/work/custom-ecommerce-platform/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Custom e-commerce platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/custom-ecommerce-platform/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "path": "/work/custom-ecommerce-platform/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Custom e-commerce platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/custom-ecommerce-platform/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "path": "/work/custom-ecommerce-platform/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Custom e-commerce platform | Manoj R",
+    "canonical": "https://mrmanoj.in/work/custom-ecommerce-platform/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "expense-tracker",
+    "path": "/work/expense-tracker/",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Expense Tracker | Manoj R",
+    "canonical": "https://mrmanoj.in/work/expense-tracker/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "expense-tracker",
+    "path": "/work/expense-tracker/",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Expense Tracker | Manoj R",
+    "canonical": "https://mrmanoj.in/work/expense-tracker/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "expense-tracker",
+    "path": "/work/expense-tracker/",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Expense Tracker | Manoj R",
+    "canonical": "https://mrmanoj.in/work/expense-tracker/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "expense-tracker",
+    "path": "/work/expense-tracker/",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Expense Tracker | Manoj R",
+    "canonical": "https://mrmanoj.in/work/expense-tracker/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "404",
+    "path": "/404.html",
+    "device": "desktop",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "404",
+    "path": "/404.html",
+    "device": "desktop",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 1440,
+    "client": 1440,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "404",
+    "path": "/404.html",
+    "device": "mobile",
+    "theme": "dark",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "404",
+    "path": "/404.html",
+    "device": "mobile",
+    "theme": "light",
+    "status": 200,
+    "errors": [],
+    "scroll": 375,
+    "client": 375,
+    "title": "Manoj R | Senior Java Backend Engineer",
+    "canonical": "https://mrmanoj.in/",
+    "ogTitle": "Manoj R | Senior Java Backend Engineer",
+    "ogUrl": "https://mrmanoj.in/"
+  },
+  {
+    "name": "home",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "work",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "experience",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "about",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "contact",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "devstart",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "expense-tracker",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "404",
+    "width": 320,
+    "scroll": 320,
+    "client": 320
+  },
+  {
+    "name": "home",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "work",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "experience",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "about",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "contact",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "devstart",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "expense-tracker",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "404",
+    "width": 375,
+    "scroll": 375,
+    "client": 375
+  },
+  {
+    "name": "home",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "work",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "experience",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "about",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "contact",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "devstart",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "expense-tracker",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "404",
+    "width": 768,
+    "scroll": 768,
+    "client": 768
+  },
+  {
+    "name": "home",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "work",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "experience",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "about",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "contact",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "devstart",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "expense-tracker",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "404",
+    "width": 1024,
+    "scroll": 1024,
+    "client": 1024
+  },
+  {
+    "name": "home",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "work",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "experience",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "about",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "contact",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "devstart",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "expense-tracker",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "404",
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440
+  },
+  {
+    "name": "home",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "work",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "experience",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "about",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "contact",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "event-driven-merchant-servicing",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "core-banking-reporting",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "unifiedops-automation",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "enterprise-integrations",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "devstart",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "custom-ecommerce-platform",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "expense-tracker",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  },
+  {
+    "name": "404",
+    "width": 1920,
+    "scroll": 1920,
+    "client": 1920
+  }
+]

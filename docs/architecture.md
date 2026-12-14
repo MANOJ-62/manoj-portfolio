@@ -1,0 +1,9 @@
+# Architecture
+
+Next.js App Router produces a static export in `out/`. Presentation uses server-rendered routes and small client components for navigation, theme, filtering and the optional email-draft form. No hosted backend, database or secrets are required. Next's webpack builder is selected because the local environment prevents Turbopack's worker socket from binding.
+
+`src/config/site.ts` owns links, portrait, résumé and flags. Project records and Zod validation are in `src/content/projects.ts`; credential data is in `src/content/credentials.ts`; `src/lib/content/provider.ts` is an initial provider interface. Presentation still imports some local modules directly and homepage composition remains fixed: a full provider migration and configuration-driven section ordering remain outstanding.
+
+Services are modeled and rendered from `src/features/services/content.ts`. They and the mailto enquiry form are disabled by default. Optional service/article paths use a catch-all route with static parameters; Next requires at least one parameter, so the disabled build generates a 404 sentinel and `scripts/prune-disabled.mjs` removes it from `out/`. `src/features/articles/content.ts` has an empty typed MDX component registry and metadata schema. There are no published articles; related-article rendering, syntax highlighting, a complete authoring pipeline and enabled-state verification remain work before enabling the feature. MDX support exists in Next configuration but no authored MDX has been validated end-to-end.
+
+Theme selection supports light, dark and system, with local-storage fallback and media-query updates. CSS variables supply basic color, layout and focus tokens; a complete semantic Tailwind token mapping, locally licensed fonts, robust theme initialization testing and more varied layouts remain outstanding. See IMPLEMENTATION_REPORT.md and the historical AUDIT_REPORT.md for evidence and remaining risks.
