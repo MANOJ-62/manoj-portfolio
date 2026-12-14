@@ -35,6 +35,7 @@ const projectSchema = z.object({
     .object({
       source: z.string().url().optional(),
       demo: z.string().url().optional(),
+      demoLabel: z.string().min(1).optional(),
       documentation: z.string().url().optional(),
     })
     .optional(),
@@ -266,7 +267,8 @@ const raw: Project[] = [
     featured: false,
     published: true,
     order: 6,
-    confidentiality: "Client identity and implementation details are withheld.",
+    confidentiality:
+      "Client project; development preview shared with owner approval.",
     problem: "A client needed a custom e-commerce application.",
     contribution: "Developed the application independently.",
     implementation: "",
@@ -276,8 +278,17 @@ const raw: Project[] = [
     seoDescription:
       "A custom client e-commerce application, with launch pending.",
     related: ["devstart", "expense"],
-    links: {},
-    images: [],
+    links: {
+      demo: "https://ecom-demo-fe.vercel.app/",
+      demoLabel: "View development preview",
+    },
+    images: [
+      {
+        src: "/projects/ecommerce/development-preview.png",
+        alt: "Development preview of the Divaksha e-commerce storefront",
+        caption: "E-commerce storefront — development preview",
+      },
+    ],
   },
   {
     id: "expense",

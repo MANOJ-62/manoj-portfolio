@@ -116,7 +116,9 @@ export default async function ProjectPage({
           {p.links.documentation && (
             <a href={p.links.documentation}>Documentation ↗</a>
           )}
-          {p.links.demo && <a href={p.links.demo}>Live demo ↗</a>}
+          {p.links.demo && (
+            <a href={p.links.demo}>{p.links.demoLabel ?? "Live demo"} ↗</a>
+          )}
         </nav>
       )}
       {related.length > 0 && (
