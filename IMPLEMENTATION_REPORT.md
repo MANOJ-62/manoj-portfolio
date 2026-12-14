@@ -32,3 +32,11 @@ Next.js 16 static export with webpack, React 19, TypeScript strict mode, Zod 4, 
 - Confirm whether the résumé phone number may be published, and confirm production hosting, domain and 404 handling only in a separately approved release exercise.
 
 No claim of complete fulfillment or production readiness is made. The `PROJECT_MEMORY.md` records these decisions for continuation.
+
+## Owner-approved final continuation — 2026-12-14
+
+The owner explicitly approved the résumé, phone number and listed professional content; earlier requests for that approval in this historical report are superseded. `PLACEHOLDERS.md` is the consolidated substitution inventory. The continuation added a thumbnail/modal gallery with keyboard controls and focus restoration, distinct illustrative cards and accessible generalized architecture SVGs, related project links, an experience timeline enhancement, footer navigation, a three-state icon theme control, configurable homepage ordering, validated email drafts, service visibility, MDX case content and a metadata-driven article fixture with syntax highlighting. A default-off build and an all-enabled fixture build were tested; fixture data is not generated as a public default route.
+
+Local default-export checks passed: format, lint, typecheck, content validation, 6 unit tests, production build, static JS budget and 12 browser tests (4 fixture tests intentionally skipped). The enabled fixture build's four desktop/mobile tests passed, covering services, article rendering, enquiry validation and gallery keyboard navigation. Lighthouse's local home gate scored performance/accessibility/best-practices/SEO 100/100/100/100; `npm audit --audit-level=high` returned zero vulnerabilities at the time of the run. Screenshots and viewport sweep are in `final-review/`.
+
+Limitations: automated checks do not establish WCAG compliance or field performance. The content-provider boundary is local and synchronous rather than a live CMS integration; adapting it to a remote CMS remains a future integration task. Test coverage exercises default-off and all-enabled builds, not every independent feature-flag combination or actual email delivery. Owner-supplied optional content remains in `PLACEHOLDERS.md`. The production host and its 404 behavior remain out of scope. No deployment or push was performed.
