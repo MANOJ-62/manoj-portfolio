@@ -1,9 +1,10 @@
-import { articles } from "@/features/articles/content";
+import { localContent } from "@/lib/content/provider";
+const articles = localContent.getArticles();
 export const dynamic = "force-static";
-import { services } from "@/features/services/content";
+const services = localContent.getServices();
 import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
-import { projects } from "@/content/projects";
+const projects = localContent.getProjects();
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     "",

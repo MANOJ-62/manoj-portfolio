@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/config/site";
+import { navigation, site } from "@/config/site";
 export function Footer() {
   return (
     <footer className="footer">
@@ -10,6 +10,13 @@ export function Footer() {
           </Link>
           <p>Thoughtful engineering, built to last.</p>
         </div>
+        <nav className="footer-links" aria-label="Footer navigation">
+          {navigation.map((n) => (
+            <Link href={n.href} key={n.href}>
+              {n.label}
+            </Link>
+          ))}
+        </nav>
         <div className="footer-links">
           <a href={site.github}>GitHub ↗</a>
           <a href={site.linkedin}>LinkedIn ↗</a>

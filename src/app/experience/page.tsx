@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { experience } from "@/content/profile";
+import Image from "next/image";
+const { experience } = localContent.getProfile();
+import Link from "next/link";
+import { localContent } from "@/lib/content/provider";
 export const metadata: Metadata = {
   title: "Experience",
   description:
@@ -30,6 +33,7 @@ export default function Experience() {
               <span className="mono">
                 0{i + 1} / {e.period}
               </span>
+              {e.logo && <Image src={e.logo} alt="" width={48} height={48} />}
               <h2>{e.company}</h2>
               <p>{e.location}</p>
             </div>
@@ -41,6 +45,26 @@ export default function Experience() {
                   <li key={b}>{b}</li>
                 ))}
               </ul>
+              <div className="experience-related">
+                {localContent
+                  .getProjects()
+                  .filter((p) => p.organization === e.company)
+                  .map((p) => (
+                    <Link key={p.id} href={`/work/${p.slug}/`}>
+                      {p.title} ↗
+                    </Link>
+                  ))}
+              </div>
+              <p className="experience-tech">
+                {[
+                  ...new Set(
+                    localContent
+                      .getProjects()
+                      .filter((p) => p.organization === e.company)
+                      .flatMap((p) => p.technologies),
+                  ),
+                ].join(" · ")}
+              </p>
             </div>
           </section>
         ))}

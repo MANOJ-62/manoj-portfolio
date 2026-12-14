@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ProjectIllustration } from "./diagrams";
 import Image from "next/image";
 import type { Project } from "@/content/projects";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -41,10 +42,7 @@ export function ProjectCard({
           />
         </div>
       ) : (
-        <div className="project-art" aria-hidden="true">
-          <span>{project.technologies[0] || project.category}</span>
-          <span>↗</span>
-        </div>
+        <ProjectIllustration id={project.id} />
       )}
       <div className="card-top">
         <span className="mono">

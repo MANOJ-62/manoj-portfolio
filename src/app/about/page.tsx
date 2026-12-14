@@ -1,7 +1,9 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { about, education, learning } from "@/content/profile";
-import { credentials, recognition } from "@/content/credentials";
+import { localContent } from "@/lib/content/provider";
+const { about, education, learning } = localContent.getProfile();
+const credentials = localContent.getCredentials();
+const recognition = localContent.getRecognition();
 import { site } from "@/config/site";
 export const metadata: Metadata = {
   title: "About",
@@ -55,7 +57,7 @@ export default function About() {
                 <strong>{c.title}</strong>
                 <br />
                 {c.issuer} · {c.date}
-                {"image" in c && c.image && (
+                {c.image && (
                   <>
                     {" "}
                     ·{" "}
@@ -63,6 +65,11 @@ export default function About() {
                       View credential ↗
                     </a>
                   </>
+                )}
+                {c.verificationUrl && (
+                  <a className="text-link" href={c.verificationUrl}>
+                    Verify ↗
+                  </a>
                 )}
               </li>
             ))}
@@ -76,6 +83,16 @@ export default function About() {
                 <strong>{a.title}</strong>
                 <br />
                 {a.issuer} · {a.date}
+                {a.image && (
+                  <a className="text-link" href={a.image}>
+                    View award ↗
+                  </a>
+                )}
+                {a.verificationUrl && (
+                  <a className="text-link" href={a.verificationUrl}>
+                    Verify ↗
+                  </a>
+                )}
               </li>
             ))}
           </ul>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { projects } from "@/content/projects";
+import { localContent } from "@/lib/content/provider";
+const projects = localContent.getProjects();
 import { site } from "@/config/site";
 import { ProjectFilter } from "@/components/project-filter";
 export const metadata: Metadata = {

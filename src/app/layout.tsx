@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { localContent } from "@/lib/content/provider";
+const articles = localContent.getArticles();
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { site } from "@/config/site";
@@ -45,7 +47,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <Header />
+        <Header showArticles={site.features.articles && articles.length > 0} />
         <main id="main">{children}</main>
         <Footer />
       </body>

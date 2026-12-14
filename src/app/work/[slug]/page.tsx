@@ -1,9 +1,13 @@
-import Image from "next/image";
+import { createElement } from "react";
+import { Gallery } from "@/components/gallery";
+import { CaseDiagram } from "@/components/diagrams";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { projects, getProject } from "@/content/projects";
-import { Diagram, ProjectCard } from "@/components/ui";
+import { localContent } from "@/lib/content/provider";
+const projects = localContent.getProjects();
+const getProject = (slug: string) => projects.find((p) => p.slug === slug);
+import { ProjectCard } from "@/components/ui";
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
 }
@@ -33,6 +37,7 @@ export default async function ProjectPage({
 }) {
   const p = getProject((await params).slug);
   if (!p) notFound();
+  const CaseContent = localContent.getCaseContent(p.slug);
   const related = projects.filter((x) => p.related?.includes(x.id)).slice(0, 2);
   return (
     <article className="shell page case-study">
@@ -56,10 +61,12 @@ export default async function ProjectPage({
           <span>STATUS</span>
           <strong>{p.status}</strong>
         </div>
-        <div>
-          <span>TECHNOLOGIES</span>
-          <strong>{p.technologies.join(" · ") || p.category}</strong>
-        </div>
+        {p.technologies.length > 0 && (
+          <div>
+            <span>TECHNOLOGIES</span>
+            <strong>{p.technologies.join(" · ")}</strong>
+          </div>
+        )}
       </div>
       <div className="case-body">
         <div className="case-section">
@@ -77,7 +84,7 @@ export default async function ProjectPage({
           </div>
         </div>
         {p.category !== "Client" && p.slug !== "expense-tracker" && (
-          <Diagram steps={p.architecture} label={p.confidentiality} />
+          <CaseDiagram project={p} />
         )}
         <div className="case-section">
           <span className="mono">03 / THE APPROACH</span>
@@ -94,27 +101,15 @@ export default async function ProjectPage({
                 <p>{p.considerations}</p>
               </>
             )}
-            <h3>Delivered capability</h3>
+            <h2>Delivered capability</h2>
             <p>{p.outcome}</p>
           </div>
         </div>
       </div>
-      {p.images && p.images.length > 0 && (
-        <section className="gallery">
-          <h2>Project preview</h2>
-          {p.images.map((image) => (
-            <a href={image.src} key={image.src}>
-              <Image
-                src={image.src}
-                alt={image.alt}
-                width={1200}
-                height={700}
-                loading="lazy"
-              />
-            </a>
-          ))}
-        </section>
+      {CaseContent && (
+        <section className="case-mdx">{createElement(CaseContent)}</section>
       )}
+      {p.images && p.images.length > 0 && <Gallery images={p.images} />}
       {p.links && Object.values(p.links).some(Boolean) && (
         <nav className="project-links" aria-label="Project links">
           {p.links.source && <a href={p.links.source}>Source code ↗</a>}

@@ -1,12 +1,11 @@
 "use client";
-import { articles } from "@/features/articles/content";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Sun, Moon, Monitor } from "lucide-react";
 import { navigation, site } from "@/config/site";
 type Theme = "system" | "light" | "dark";
-export function Header() {
+export function Header({ showArticles }: { showArticles: boolean }) {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<Theme>("system");
   const button = useRef<HTMLButtonElement>(null);
@@ -36,12 +35,14 @@ export function Header() {
     try {
       localStorage.setItem("theme", value);
     } catch {}
-    document.documentElement.dataset.theme =
+    document.documentElement.setAttribute(
+      "data-theme",
       value === "system"
         ? matchMedia("(prefers-color-scheme: light)").matches
           ? "light"
           : "dark"
-        : value;
+        : value,
+    );
   }
   useEffect(() => {
     const media = matchMedia("(prefers-color-scheme: light)");
@@ -70,9 +71,7 @@ export function Header() {
             ...(site.features.services
               ? [{ label: "Services", href: "/services/" }]
               : []),
-            ...(site.features.articles && articles.length > 0
-              ? [{ label: "Notes", href: "/notes/" }]
-              : []),
+            ...(showArticles ? [{ label: "Notes", href: "/notes/" }] : []),
           ].map((n) => (
             <Link
               key={n.href}
@@ -94,18 +93,26 @@ export function Header() {
           )}
         </nav>
         <div className="nav-actions">
-          <label className="theme-control">
-            <span className="sr-only">Color theme</span>
-            <select
-              value={theme}
-              onChange={(e) => changeTheme(e.target.value as Theme)}
-              aria-label="Color theme"
-            >
-              <option value="system">System</option>
-              <option value="light">Light</option>
-              <option value="dark">Dark</option>
-            </select>
-          </label>
+          <div className="theme-switch" role="group" aria-label="Color theme">
+            {(
+              [
+                { value: "system", label: "System", Icon: Monitor },
+                { value: "light", label: "Light", Icon: Sun },
+                { value: "dark", label: "Dark", Icon: Moon },
+              ] as const
+            ).map(({ value, label, Icon }) => (
+              <button
+                key={value}
+                type="button"
+                aria-label={`${label} theme`}
+                aria-pressed={theme === value}
+                onClick={() => changeTheme(value)}
+                title={label}
+              >
+                <Icon size={16} />
+              </button>
+            ))}
+          </div>
           <button
             ref={button}
             className="icon-button menu-button"

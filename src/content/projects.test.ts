@@ -7,6 +7,11 @@ describe("project content", () => {
   it("rejects duplicate slugs", () => {
     expect(() => validateProjects([projects[0], projects[0]])).toThrow();
   });
+  it("rejects invalid related-project references", () => {
+    expect(() =>
+      validateProjects([{ ...projects[0], related: ["missing"] }]),
+    ).toThrow();
+  });
   it("rejects unsupported statuses", () => {
     expect(() =>
       validateProjects([{ ...projects[0], status: "invented" }]),

@@ -1,4 +1,13 @@
-export const experience = [
+export type Experience = {
+  company: string;
+  role: string;
+  period: string;
+  location: string;
+  focus: string;
+  bullets: string[];
+  logo?: string;
+};
+export const experience: Experience[] = [
   {
     company: "Cognizant",
     role: "Senior Software Engineer",

@@ -1,24 +1,22 @@
 "use client";
 import { useState } from "react";
 import { site } from "@/config/site";
+import { parseEnquiry, enquiryMailto } from "@/features/enquiries/model";
 export function Enquiry() {
   const [error, setError] = useState("");
   return (
     <form
       className="enquiry"
+      noValidate
       onSubmit={(e) => {
         e.preventDefault();
-        const data = new FormData(e.currentTarget);
-        const name = String(data.get("name") || "").trim();
-        const email = String(data.get("email") || "").trim();
-        const description = String(data.get("description") || "").trim();
-        if (!name || !email || !description) {
-          setError("Please complete the required fields.");
+        const result = parseEnquiry(new FormData(e.currentTarget));
+        if (!result.success) {
+          setError(result.error.issues.map((issue) => issue.message).join(" "));
           return;
         }
         setError("");
-        const body = `Name: ${name}\nEmail: ${email}\nCompany: ${data.get("company")}\nProject type: ${data.get("type")}\nBudget: ${data.get("budget")}\nTimeline: ${data.get("timeline")}\n\n${description}`;
-        window.location.href = `mailto:${site.email}?subject=${encodeURIComponent("Project enquiry")}&body=${encodeURIComponent(body)}`;
+        window.location.href = enquiryMailto(result.data, site.email);
       }}
     >
       <h2>Project enquiry</h2>

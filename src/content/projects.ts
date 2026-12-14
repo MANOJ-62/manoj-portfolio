@@ -40,7 +40,11 @@ const projectSchema = z.object({
     .optional(),
   images: z
     .array(
-      z.object({ src: z.string().startsWith("/"), alt: z.string().min(1) }),
+      z.object({
+        src: z.string().startsWith("/"),
+        alt: z.string().min(1),
+        caption: z.string().optional(),
+      }),
     )
     .optional(),
   related: z.array(z.string()).optional(),
@@ -82,6 +86,7 @@ const raw: Project[] = [
     ],
     seoDescription:
       "Event-driven merchant servicing with Java, Spring Boot and Kafka.",
+    related: ["banking", "integrations"],
   },
   {
     id: "banking",
@@ -123,6 +128,7 @@ const raw: Project[] = [
     ],
     seoDescription:
       "Core banking reporting with Apache Camel, JasperReports and PostgreSQL.",
+    related: ["merchant", "unifiedops"],
   },
   {
     id: "unifiedops",
@@ -156,6 +162,7 @@ const raw: Project[] = [
     ],
     seoDescription:
       "UnifiedOps: centralized engineering operations automation.",
+    related: ["banking", "integrations"],
   },
   {
     id: "integrations",
@@ -196,6 +203,7 @@ const raw: Project[] = [
     ],
     seoDescription:
       "Enterprise application development and system integrations.",
+    related: ["merchant", "unifiedops"],
   },
   {
     id: "devstart",
@@ -233,6 +241,15 @@ const raw: Project[] = [
         src: "/devStart/homepage.png",
         alt: "DevStart application homepage showing its first-run setup assistant",
       },
+      ...(process.env.NEXT_PUBLIC_PORTFOLIO_TEST_FIXTURES === "true"
+        ? [
+            {
+              src: "/favicon.svg",
+              alt: "Local gallery test fixture",
+              caption: "Local test fixture",
+            },
+          ]
+        : []),
     ],
     links: {},
     related: ["banking", "unifiedops"],
@@ -258,6 +275,7 @@ const raw: Project[] = [
     architecture: ["Client requirements", "Custom application"],
     seoDescription:
       "A custom client e-commerce application, with launch pending.",
+    related: ["devstart", "expense"],
     links: {},
     images: [],
   },
@@ -281,6 +299,7 @@ const raw: Project[] = [
     outcome: "Completed academic mini project.",
     architecture: ["User", "Expense tracking application"],
     seoDescription: "Expense Tracker, an MCA academic mini project.",
+    related: ["devstart", "commerce"],
     links: {},
     images: [],
   },

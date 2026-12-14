@@ -14,9 +14,10 @@ export const site = {
   portrait: "/profile-optimized.webp",
   features: {
     resume: true,
-    services: false,
-    projectEnquiries: false,
-    articles: false,
+    services: process.env.NEXT_PUBLIC_PORTFOLIO_TEST_FEATURES === "true",
+    projectEnquiries:
+      process.env.NEXT_PUBLIC_PORTFOLIO_TEST_FEATURES === "true",
+    articles: process.env.NEXT_PUBLIC_PORTFOLIO_TEST_FEATURES === "true",
     projectFilters: true,
   },
   homeSections: [

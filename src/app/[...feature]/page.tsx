@@ -1,9 +1,10 @@
-import { articles } from "@/features/articles/content";
+import { localContent } from "@/lib/content/provider";
+const articles = localContent.getArticles();
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { site } from "@/config/site";
-import { services } from "@/features/services/content";
+const services = localContent.getServices();
 export const dynamicParams = false;
 export function generateStaticParams() {
   const routes = [
@@ -62,6 +63,18 @@ export default async function FeaturePage({
             <article className="about-prose">
               <article.Content />
             </article>
+            {article.related.length > 0 && (
+              <nav aria-label="Related articles">
+                <h2>Related notes</h2>
+                {articles
+                  .filter((a) => article.related.includes(a.slug))
+                  .map((a) => (
+                    <Link key={a.slug} href={`/notes/${a.slug}/`}>
+                      {a.title}
+                    </Link>
+                  ))}
+              </nav>
+            )}
           </>
         ) : (
           <div className="project-grid">
@@ -110,6 +123,26 @@ export default async function FeaturePage({
             </ul>
           </section>
           <p>{item.technologies.join(" · ")}</p>
+          {item.related.length > 0 && (
+            <section className="related">
+              <h2>Related work</h2>
+              <div className="project-grid">
+                {localContent
+                  .getProjects()
+                  .filter((p) => item.related.includes(p.id))
+                  .map((p) => (
+                    <Link
+                      href={`/work/${p.slug}/`}
+                      className="project-card"
+                      key={p.id}
+                    >
+                      <h3>{p.title}</h3>
+                      <p>{p.summary}</p>
+                    </Link>
+                  ))}
+              </div>
+            </section>
+          )}
           {site.features.projectEnquiries && (
             <Link className="button primary" href="/contact/">
               Discuss a project →

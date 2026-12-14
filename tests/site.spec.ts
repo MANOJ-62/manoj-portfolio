@@ -19,14 +19,15 @@ test("navigation, filter, menu and theme persistence", async ({
   isMobile,
 }) => {
   await page.goto("/");
-  await page
-    .getByRole("combobox", { name: "Color theme" })
-    .selectOption("light");
+  await page.getByRole("button", { name: "Light theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   if (isMobile) await page.getByRole("button", { name: "Open menu" }).click();
-  await page.getByRole("link", { name: "Work", exact: true }).click();
+  await page
+    .getByRole("navigation", { name: "Main navigation" })
+    .getByRole("link", { name: "Work", exact: true })
+    .click();
   await page.getByRole("button", { name: "Academic" }).click();
   await expect(page.getByRole("heading", { name: "DevStart" })).toBeVisible();
   await page.getByRole("link", { name: /DevStart/ }).click();
@@ -73,4 +74,44 @@ test("resume, photo, contact and disabled routes", async ({
     "href",
     /^mailto:/,
   );
+});
+test("gallery closes with escape and restores focus", async ({ page }) => {
+  await page.goto("/work/devstart/");
+  const trigger = page.getByRole("button", { name: /View image 1/ });
+  await trigger.click();
+  await expect(
+    page.getByRole("dialog", { name: "Image preview" }),
+  ).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(
+    page.getByRole("dialog", { name: "Image preview" }),
+  ).not.toBeVisible();
+  await expect(trigger).toBeFocused();
+});
+test("optional technologies do not display category as technology", async ({
+  page,
+}) => {
+  await page.goto("/work/expense-tracker/");
+  await expect(page.getByText("TECHNOLOGIES", { exact: true })).toHaveCount(0);
+  await page.goto("/work/custom-ecommerce-platform/");
+  await expect(page.getByText("TECHNOLOGIES", { exact: true })).toHaveCount(0);
+});
+test("system theme remains usable when storage is unavailable", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({ colorScheme: "light" });
+  await context.addInitScript(() => {
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw new Error("storage denied");
+      },
+    });
+  });
+  const page = await context.newPage();
+  await page.goto("/");
+  await page.getByRole("button", { name: "Dark theme" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("button", { name: "System theme" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await context.close();
 });

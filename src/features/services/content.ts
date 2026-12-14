@@ -7,6 +7,7 @@ const schema = z.object({
   deliverables: z.array(z.string()).min(1),
   technologies: z.array(z.string()),
   related: z.array(z.string()),
+  visible: z.boolean().default(true),
 });
 const content = [
   {
@@ -69,4 +70,7 @@ const content = [
     related: ["unifiedops"],
   },
 ];
-export const services = z.array(schema).parse(content);
+export const services = z
+  .array(schema)
+  .parse(content)
+  .filter((service) => service.visible);
