@@ -24,6 +24,7 @@ export const site = {
     "journey",
     "work",
     "capabilities",
+    "entrepreneurship",
     "projects",
     "learning",
     "contact",

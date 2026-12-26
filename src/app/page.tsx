@@ -67,10 +67,60 @@ export default function Home() {
         </div>
       </section>
     ),
+    entrepreneurship: (
+      <section className="section shell entrepreneurship">
+        <div className="entrepreneurship-copy">
+          <p className="eyebrow">04 / ENTREPRENEURSHIP</p>
+          <h2>
+            <span>Building something</span>
+            <br className="entrepreneurship-heading-break" />{" "}
+            <span>of our own.</span>
+          </h2>
+          <div className="entrepreneurship-details">
+            <h3>TwinKernel Labs</h3>
+            <p className="entrepreneurship-role">Co-Founder</p>
+            <p className="entrepreneurship-description">
+              I co-founded TwinKernel Labs with a shared vision of building
+              practical software products and helping businesses solve
+              real-world problems through thoughtful engineering.
+            </p>
+            <a
+              className="text-link entrepreneurship-link"
+              href="https://twinkernellabs.mrmanoj.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Explore TwinKernel Labs <ArrowUpRight size={16} />
+            </a>
+          </div>
+        </div>
+        <a
+          className="venture-brand"
+          href="https://twinkernellabs.mrmanoj.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit TwinKernel Labs website (opens in a new tab)"
+        >
+          <span className="venture-lockup">
+            <Image
+              src="/logos/twinkernel-mark.svg"
+              width={84}
+              height={84}
+              alt=""
+            />
+            <span className="venture-wordmark">
+              twin<span>kernel</span>
+              <small>LABS</small>
+            </span>
+          </span>
+          <span className="venture-caption">SOFTWARE ENGINEERING STUDIO</span>
+        </a>
+      </section>
+    ),
     projects: (
       <section className="section shell">
         <SectionHeading
-          eyebrow="04 / BEYOND THE DAY JOB"
+          eyebrow="05 / BEYOND THE DAY JOB"
           title="Projects beyond enterprise."
           description="Academic and independent projects, each with its own engineering context."
         />
@@ -84,7 +134,7 @@ export default function Home() {
     learning: (
       <section className="section shell learning">
         <div>
-          <p className="eyebrow">05 / ALWAYS LEARNING</p>
+          <p className="eyebrow">06 / ALWAYS LEARNING</p>
           <h2>
             Curiosity is part
             <br />
@@ -104,7 +154,7 @@ export default function Home() {
     contact: (
       <section className="section shell contact-banner">
         <div>
-          <p className="eyebrow">06 / GET IN TOUCH</p>
+          <p className="eyebrow">07 / GET IN TOUCH</p>
           <h2>
             Let’s build something
             <br />
